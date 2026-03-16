@@ -1,0 +1,28 @@
+{
+  "name": "nxt",
+  "version": "1.0.0",
+  "description": "CLI to download folders from GitHub repo (public + private)",
+  "main": "index.js",
+  "bin": {
+    "nxt": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "github",
+    "download",
+    "template"
+  ],
+  "author": "Devkuldeep",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "degit": "^2.8.4",
+    "fs-extra": "^11.3.4",
+    "inquirer": "^13.3.2",
+    "ora": "^5.4.1"
+  }
+}
